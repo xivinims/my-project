@@ -1,0 +1,21 @@
+{
+  "sessionId": "3fa71199-0bba-4578-a7d5-7aa79627f63e",
+  "name": "Abra o meu GitHub",
+  "createdAt": "2026-11-27T16:16:40.283Z",
+  "filename": "3fa71199-0bba-4578-a7d5-7aa79627f63e.json",
+  "geminiStarted": false,
+  "messages": [
+    {
+      "id": "1cbca010-4b03-46ea-bb06-98b463320c72",
+      "role": "user",
+      "content": "Abra o meu GitHub",
+      "status": "pending",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-11-27T16:16:40.891Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
+}
